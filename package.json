@@ -37,7 +37,7 @@
     "@radix-ui/react-tooltip": "^1.2.8",
     "@radix-ui/react-use-controllable-state": "^1.2.2",
     "@runwayml/sdk": "^3.11.0",
-    "@shikijs/transformers": "^3.19.0",
+    "@shikijs/transformers": "^3.22.0",
     "@t3-oss/env-core": "^0.13.8",
     "@t3-oss/env-nextjs": "^0.13.8",
     "@tiptap/core": "^3.12.1",
